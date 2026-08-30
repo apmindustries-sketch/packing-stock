@@ -1,0 +1,7 @@
+# Only the hosted scan page is published. Everything else — the Apps Script
+# source, its config (Sheet id, Drive folder id, WhatsApp key) and the tests —
+# stays local.
+*
+!.gitignore
+!docs/
+!docs/**
